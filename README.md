@@ -24,7 +24,7 @@ Terraform atom that provisions a single AWS SQS queue with tf-label naming and t
 
 ```hcl
 module "sqs_queue" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-sqs-queue-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-sqs-queue-aws.git?ref=v1.1.0"
 
   namespace = "eg"
   stage     = "prod"
